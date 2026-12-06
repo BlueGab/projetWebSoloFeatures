@@ -1,0 +1,35 @@
+html,body{
+    width:100vw;
+    height:100vh;
+}
+
+body {
+    margin : 0;
+}
+
+#screen {
+    width: 80vw;
+    height: 100vh;
+    
+    overflow: hidden;
+    border-left: solid;
+    border-right: solid;    
+    margin: auto;
+
+    background-color: #e5e5e5;
+
+    display: grid;
+    grid-template-columns: 100px 1fr 100px;
+    grid-template-rows: 50px 100px 1fr 50px;
+}
+
+#titre {
+    grid-column: 2;
+    grid-row: 2;
+}
+
+#menu {
+    grid-column: 2;
+    grid-row: 3;
+    background-color: #c3c2c2;
+}
